@@ -86,6 +86,7 @@ Leadership, Client Communication, Technical Documentation, Mentorship, Product O
 ### 🏆 **Awards & Recognitions**
 
 * **Most Impactful Project Award** – SELISE Digital Platforms (2023)
+* **MVP** – SELISE Digital Platforms (2026, October)
 * **Best Innovative Idea Award** – BGCTUB (2018)
 * **ICPC** Regional Participant - (NSU ‘15, CUET ‘17, UAP ‘16-’17)
 * 3x Intra-University Programming Contest Champion
@@ -98,7 +99,7 @@ Leadership, Client Communication, Technical Documentation, Mentorship, Product O
 
 * Designed and implemented modules that automated audit workflows using GPT and OCR.
 * Processed 400k+ cases annually, serving multiple large-scale clients in Europe.
-* Stack: .NET 6, Angular, Microservices, Google OCR, GPT APIs
+* Stack: .NET, Angular, Microservices, Google OCR, GPT APIs, Enterprise AI (Vertex AI)
 
 **Healthcare SaaS Platform (CRM/ERP/Inventory)**
 
